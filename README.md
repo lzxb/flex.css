@@ -30,7 +30,7 @@ Then,here comes a magic effient layout tool of mobile terminal development ...
 ```
 Concise api, 
 familiar attribute values, makes it easy for you to get started in using flex.css.
-In html, the layout is bind with attributes, so it is seperated from css. In this way, it will be easier for you
+In html, the layout is bind with attributes, so it is separated from css. In this way, it will be easier for you
 to maintain and modify your layout without modifying css.
 ```
 
